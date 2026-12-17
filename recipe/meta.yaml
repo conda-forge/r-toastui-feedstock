@@ -3,7 +3,7 @@
 
 package:
   name: r-toastui
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1b09369135477caaad42b187ead6c097c9e7ee50d7f22698a5e17ed1ae9eb806
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
